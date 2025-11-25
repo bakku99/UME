@@ -1,0 +1,33 @@
+[11/24/2025 7:22:33 PM] FGU: v5.0.0 (2025-11-12)
+[11/24/2025 7:22:33 PM] OS: Windows 11  (10.0.26200) 64bit
+[11/24/2025 7:22:33 PM] GRAPHICS: NVIDIA GeForce RTX 5090 : 32101
+[11/24/2025 7:22:33 PM] UI SCALE: 1
+[11/24/2025 7:22:33 PM] USER: bakku
+[11/24/2025 7:22:33 PM] Launcher scene starting.
+[11/24/2025 7:22:54 PM] Starting cloud server mode. [bakku]
+[11/24/2025 7:23:02 PM] Game server started. [64.225.48.148:61833]
+[11/24/2025 7:23:02 PM] Launcher scene exiting.
+[11/24/2025 7:23:02 PM] Tabletop scene starting.
+[11/24/2025 7:23:02 PM] CAMPAIGN: UME Testing
+[11/24/2025 7:23:02 PM] RULESET: 5E
+[11/24/2025 7:23:02 PM] NETWORK STATUS: [Server] [Connected]
+  [Server Type - CLOUD - PUBLIC]
+[11/24/2025 7:23:02 PM] Match successfully created on lobby.
+[11/24/2025 7:23:11 PM] MEASURE: RULESETS LOAD - 8.7762268 - 5E
+[11/24/2025 7:23:11 PM] MEASURE: EXTENSIONS LOAD - 0.037011 - 2
+[11/24/2025 7:23:13 PM] MEASURE: MODULE LIST BUILD - 2.2790477 - 218
+[11/24/2025 7:23:13 PM] MEASURE: REFRESH IMAGE ASSETS - 0.0548408
+[11/24/2025 7:23:13 PM] MEASURE: REFRESH PORTRAIT ASSETS - 0.0484544
+[11/24/2025 7:23:13 PM] MEASURE: REFRESH TOKEN ASSETS - 0.040308
+[11/24/2025 7:23:13 PM] MEASURE: ASSET LIST BUILD - 0.14474
+[11/24/2025 7:23:14 PM] MEASURE: LOAD - PART 1 - 12.13675
+[11/24/2025 7:23:16 PM] Fantasy Grounds - v5.0.0 (2025-11-12)
+[11/24/2025 7:23:16 PM] RULESET: Dungeons and Dragons (5E) ruleset (2025-11-14) for Fantasy Grounds
+Copyright 2025 Smiteworks USA, LLC
+[11/24/2025 7:23:16 PM] RULESET: Core RPG ruleset (2025-10-29) for Fantasy Grounds
+Copyright 2025 Smiteworks USA, LLC
+[11/24/2025 7:23:16 PM] EXTENSION: (LINK)\rClock Adjuster v4.7:\rProvides an interface for easy time tracking and management.\nThis extension is a combined effort of PR6I6E6ST (Troy Monteith), bmos, PokeyCA, MeAndUnique, Corun-Kail, and JustinFreitas.
+[11/24/2025 7:23:16 PM] EXTENSION: Extension (Feature: Universal Moon Engine) loaded.
+[11/24/2025 7:23:16 PM] MEASURE: LOAD - PART 2 - 1.735934
+[11/24/2025 7:25:18 PM] MEASURE: MODULE LOAD - 0.011249 - Calendars
+[11/24/2025 7:28:16 PM] Campaign saved. (0s)

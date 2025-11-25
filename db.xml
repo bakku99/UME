@@ -1,0 +1,979 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root version="5" dataversion="20250919" release="8.1|CoreRPG:7">
+	<calendar>
+		<public />
+		<base>
+			<public />
+		</base>
+		<current>
+			<public />
+			<day type="number">16</day>
+			<epoch type="string">test</epoch>
+			<hour type="number">18</hour>
+			<month type="number">4</month>
+			<year type="number">35</year>
+		</current>
+		<data>
+			<public />
+			<complete type="number">1</complete>
+			<lunardaycalc type="string">gregorian</lunardaycalc>
+			<lunarweek>
+				<public />
+				<day1 type="string">Sunday</day1>
+				<day2 type="string">Monday</day2>
+				<day3 type="string">Tuesday</day3>
+				<day4 type="string">Wednesday</day4>
+				<day5 type="string">Thursday</day5>
+				<day6 type="string">Friday</day6>
+				<day7 type="string">Saturday</day7>
+			</lunarweek>
+			<name type="string">Gregorian Calendar</name>
+			<periods>
+				<public />
+				<period1>
+					<public />
+					<days type="number">31</days>
+					<holidays>
+						<public />
+						<holiday1>
+							<public />
+							<duration type="number">1</duration>
+							<name type="string">New Year</name>
+							<startday type="number">1</startday>
+						</holiday1>
+					</holidays>
+					<name type="string">January</name>
+				</period1>
+				<period10>
+					<public />
+					<days type="number">31</days>
+					<name type="string">October</name>
+				</period10>
+				<period11>
+					<public />
+					<days type="number">30</days>
+					<name type="string">November</name>
+				</period11>
+				<period12>
+					<public />
+					<days type="number">31</days>
+					<holidays>
+						<public />
+						<holiday1>
+							<public />
+							<duration type="number">1</duration>
+							<name type="string">Christmas</name>
+							<startday type="number">25</startday>
+						</holiday1>
+					</holidays>
+					<name type="string">December</name>
+				</period12>
+				<period2>
+					<public />
+					<days type="number">28</days>
+					<name type="string">February</name>
+				</period2>
+				<period3>
+					<public />
+					<days type="number">31</days>
+					<name type="string">March</name>
+				</period3>
+				<period4>
+					<public />
+					<days type="number">30</days>
+					<name type="string">April</name>
+				</period4>
+				<period5>
+					<public />
+					<days type="number">31</days>
+					<name type="string">May</name>
+				</period5>
+				<period6>
+					<public />
+					<days type="number">30</days>
+					<name type="string">June</name>
+				</period6>
+				<period7>
+					<public />
+					<days type="number">31</days>
+					<name type="string">July</name>
+				</period7>
+				<period8>
+					<public />
+					<days type="number">31</days>
+					<name type="string">August</name>
+				</period8>
+				<period9>
+					<public />
+					<days type="number">30</days>
+					<name type="string">September</name>
+				</period9>
+			</periods>
+			<periodvarcalc type="string">gregorian</periodvarcalc>
+			<setting type="string">Any</setting>
+		</data>
+	</calendar>
+	<charsheet>
+		<public />
+	</charsheet>
+	<combattracker>
+		<public />
+	</combattracker>
+	<currencies>
+		<public />
+		<id-00001>
+			<public />
+			<name type="string">PP</name>
+			<value type="number">10</value>
+			<weight type="number">0.02</weight>
+		</id-00001>
+		<id-00002>
+			<public />
+			<name type="string">GP</name>
+			<value type="number">1</value>
+			<weight type="number">0.02</weight>
+		</id-00002>
+		<id-00003>
+			<public />
+			<name type="string">EP</name>
+			<value type="number">0.5</value>
+			<weight type="number">0.02</weight>
+		</id-00003>
+		<id-00004>
+			<public />
+			<name type="string">SP</name>
+			<value type="number">0.1</value>
+			<weight type="number">0.02</weight>
+		</id-00004>
+		<id-00005>
+			<public />
+			<name type="string">CP</name>
+			<value type="number">0.01</value>
+			<weight type="number">0.02</weight>
+		</id-00005>
+	</currencies>
+	<DB>
+		<battlechance type="number">0</battlechance>
+		<byhours type="number">0</byhours>
+		<checkweather type="number">0</checkweather>
+		<destination type="number">0</destination>
+		<encounterchance type="number">0</encounterchance>
+		<encounterchancenum type="number">0</encounterchancenum>
+		<isgmonly type="number">0</isgmonly>
+		<perlimit type="number">0</perlimit>
+		<perlimittwo type="number">0</perlimittwo>
+		<remaining type="number">0</remaining>
+		<speed type="number">3.72902423865755</speed>
+		<speedunit type="number">0</speedunit>
+		<timedeventlist />
+		<timedreminderlist />
+		<traveled type="number">0</traveled>
+	</DB>
+	<effects>
+		<public />
+	</effects>
+	<languages>
+		<public />
+		<id-00001>
+			<public />
+			<font type="string">Primordial</font>
+			<name type="string">Primordial</name>
+		</id-00001>
+		<id-00002>
+			<public />
+			<font type="string">Elven</font>
+			<name type="string">Aquan</name>
+		</id-00002>
+		<id-00003>
+			<public />
+			<name type="string">Common Sign Language</name>
+		</id-00003>
+		<id-00004>
+			<public />
+			<font type="string">Celestial</font>
+			<name type="string">Celestial</name>
+		</id-00004>
+		<id-00005>
+			<public />
+			<font type="string">Infernal</font>
+			<name type="string">Infernal</name>
+		</id-00005>
+		<id-00006>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Gnomish</name>
+		</id-00006>
+		<id-00007>
+			<public />
+			<font type="string">Elven</font>
+			<name type="string">Undercommon</name>
+		</id-00007>
+		<id-00008>
+			<public />
+			<font type="string">Draconic</font>
+			<name type="string">Draconic</name>
+		</id-00008>
+		<id-00009>
+			<public />
+			<font type="string">Infernal</font>
+			<name type="string">Abyssal</name>
+		</id-00009>
+		<id-00010>
+			<public />
+			<font type="string">Elven</font>
+			<name type="string">Sylvan</name>
+		</id-00010>
+		<id-00011>
+			<public />
+			<name type="string">Thieves' Cant</name>
+		</id-00011>
+		<id-00012>
+			<public />
+			<name type="string">Common</name>
+		</id-00012>
+		<id-00013>
+			<public />
+			<name type="string">Druidic</name>
+		</id-00013>
+		<id-00014>
+			<public />
+			<name type="string">Aarakocra</name>
+		</id-00014>
+		<id-00015>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Terran</name>
+		</id-00015>
+		<id-00016>
+			<public />
+			<font type="string">Draconic</font>
+			<name type="string">Ignan</name>
+		</id-00016>
+		<id-00017>
+			<public />
+			<name type="string">Deep Speech</name>
+		</id-00017>
+		<id-00018>
+			<public />
+			<font type="string">Draconic</font>
+			<name type="string">Auran</name>
+		</id-00018>
+		<id-00019>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Orc</name>
+		</id-00019>
+		<id-00020>
+			<public />
+			<name type="string">Halfling</name>
+		</id-00020>
+		<id-00021>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Dwarvish</name>
+		</id-00021>
+		<id-00022>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Giant</name>
+		</id-00022>
+		<id-00023>
+			<public />
+			<font type="string">Elven</font>
+			<name type="string">Elvish</name>
+		</id-00023>
+		<id-00024>
+			<public />
+			<font type="string">Dwarven</font>
+			<name type="string">Goblin</name>
+		</id-00024>
+	</languages>
+	<modifiers>
+		<public />
+	</modifiers>
+	<moons />
+	<motd>
+		<public />
+	</motd>
+	<options>
+		<public />
+		<DDCL-custom type="string">images/decals/swk_decal.png@SmiteWorks Assets</DDCL-custom>
+	</options>
+	<partysheet>
+		<public />
+	</partysheet>
+	<picture>
+		<public />
+	</picture>
+	<settings>
+		<imagedeathmarker>
+			<id-00001>
+				<set type="string">Blood - Red</set>
+			</id-00001>
+			<id-00002>
+				<id type="string">fiend</id>
+			</id-00002>
+			<id-00003>
+				<id type="string">elemental</id>
+			</id-00003>
+			<id-00004>
+				<id type="string">ooze</id>
+			</id-00004>
+			<id-00005>
+				<id type="string">monstrosity</id>
+			</id-00005>
+			<id-00006>
+				<id type="string">celestial</id>
+			</id-00006>
+			<id-00007>
+				<id type="string">fey</id>
+			</id-00007>
+			<id-00008>
+				<id type="string">dragon</id>
+			</id-00008>
+			<id-00009>
+				<id type="string">beast</id>
+			</id-00009>
+			<id-00010>
+				<id type="string">humanoid</id>
+			</id-00010>
+			<id-00011>
+				<id type="string">aberration</id>
+			</id-00011>
+			<id-00012>
+				<id type="string">undead</id>
+				<set type="string">Blood - Violet</set>
+			</id-00012>
+			<id-00013>
+				<id type="string">giant</id>
+			</id-00013>
+			<id-00014>
+				<id type="string">construct</id>
+				<set type="string">Blood - Black</set>
+			</id-00014>
+			<id-00015>
+				<id type="string">plant</id>
+				<set type="string">Blood - Green</set>
+			</id-00015>
+		</imagedeathmarker>
+		<imagedeathmarkerset>
+			<id-00001>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Green</name>
+				<tint type="string">FF008000</tint>
+			</id-00001>
+			<id-00002>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Red</name>
+				<tint type="string">FF800000</tint>
+			</id-00002>
+			<id-00003>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Brown</name>
+				<tint type="string">FF705030</tint>
+			</id-00003>
+			<id-00004>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Violet</name>
+				<tint type="string">FF8000C0</tint>
+			</id-00004>
+			<id-00005>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Black</name>
+				<tint type="string">FF202020</tint>
+			</id-00005>
+			<id-00006>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/tombstone/tombstone_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/tombstone/tombstone_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/tombstone/tombstone_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/tombstone/tombstone_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/tombstone/tombstone_05.png@SmiteWorks Assets</value>
+					</id-00005>
+				</assets>
+				<name type="string">Tombstone</name>
+			</id-00006>
+			<id-00007>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/tombstone/tombstone_square_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/tombstone/tombstone_square_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/tombstone/tombstone_square_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/tombstone/tombstone_square_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/tombstone/tombstone_square_05.png@SmiteWorks Assets</value>
+					</id-00005>
+				</assets>
+				<name type="string">Tombstone - Square</name>
+			</id-00007>
+			<id-00008>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/tombstone/tombstone_round_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/tombstone/tombstone_round_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/tombstone/tombstone_round_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/tombstone/tombstone_round_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/tombstone/tombstone_round_05.png@SmiteWorks Assets</value>
+					</id-00005>
+				</assets>
+				<name type="string">Tombstone - Round</name>
+			</id-00008>
+			<id-00009>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/skull/skull_square_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/skull/skull_square_02.png@SmiteWorks Assets</value>
+					</id-00002>
+				</assets>
+				<name type="string">Skull - Square</name>
+			</id-00009>
+			<id-00010>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Blue</name>
+				<tint type="string">FF3040C0</tint>
+			</id-00010>
+			<id-00011>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/skull/skull_round_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/skull/skull_round_02.png@SmiteWorks Assets</value>
+					</id-00002>
+				</assets>
+				<name type="string">Skull - Round</name>
+			</id-00011>
+			<id-00012>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/blood/blood_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/blood/blood_02.png@SmiteWorks Assets</value>
+					</id-00002>
+					<id-00003>
+						<value type="string">images/Death Markers/blood/blood_03.png@SmiteWorks Assets</value>
+					</id-00003>
+					<id-00004>
+						<value type="string">images/Death Markers/blood/blood_04.png@SmiteWorks Assets</value>
+					</id-00004>
+					<id-00005>
+						<value type="string">images/Death Markers/blood/blood_05.png@SmiteWorks Assets</value>
+					</id-00005>
+					<id-00006>
+						<value type="string">images/Death Markers/blood/blood_06.png@SmiteWorks Assets</value>
+					</id-00006>
+					<id-00007>
+						<value type="string">images/Death Markers/blood/blood_07.png@SmiteWorks Assets</value>
+					</id-00007>
+					<id-00008>
+						<value type="string">images/Death Markers/blood/blood_08.png@SmiteWorks Assets</value>
+					</id-00008>
+					<id-00009>
+						<value type="string">images/Death Markers/blood/blood_09.png@SmiteWorks Assets</value>
+					</id-00009>
+					<id-00010>
+						<value type="string">images/Death Markers/blood/blood_10.png@SmiteWorks Assets</value>
+					</id-00010>
+					<id-00011>
+						<value type="string">images/Death Markers/blood/blood_11.png@SmiteWorks Assets</value>
+					</id-00011>
+					<id-00012>
+						<value type="string">images/Death Markers/blood/blood_12.png@SmiteWorks Assets</value>
+					</id-00012>
+					<id-00013>
+						<value type="string">images/Death Markers/blood/blood_13.png@SmiteWorks Assets</value>
+					</id-00013>
+					<id-00014>
+						<value type="string">images/Death Markers/blood/blood_14.png@SmiteWorks Assets</value>
+					</id-00014>
+					<id-00015>
+						<value type="string">images/Death Markers/blood/blood_15.png@SmiteWorks Assets</value>
+					</id-00015>
+					<id-00016>
+						<value type="string">images/Death Markers/blood/blood_16.png@SmiteWorks Assets</value>
+					</id-00016>
+					<id-00017>
+						<value type="string">images/Death Markers/blood/blood_17.png@SmiteWorks Assets</value>
+					</id-00017>
+				</assets>
+				<name type="string">Blood - Yellow</name>
+				<tint type="string">FFB0A000</tint>
+			</id-00012>
+			<id-00013>
+				<assets>
+					<id-00001>
+						<value type="string">images/Death Markers/skull/skull_01.png@SmiteWorks Assets</value>
+					</id-00001>
+					<id-00002>
+						<value type="string">images/Death Markers/skull/skull_02.png@SmiteWorks Assets</value>
+					</id-00002>
+				</assets>
+				<name type="string">Skull</name>
+			</id-00013>
+		</imagedeathmarkerset>
+		<sound>
+			<ss>
+				<authtoken type="string">300dafa1e7119d85fcd4426b024b77b26573af0a</authtoken>
+				<sessionid type="string">3bf3eabdd2004118b190a6804b35d3a0</sessionid>
+			</ss>
+		</sound>
+		<tokenlight>
+			<public />
+			<id-00001>
+				<public />
+				<animspeed type="number">25</animspeed>
+				<animtype type="string">flicker</animtype>
+				<bright type="number">15</bright>
+				<color type="string">FFFFF3E1</color>
+				<dim type="number">45</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">3600</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Lamp</name>
+				<tag type="string">lamp</tag>
+			</id-00001>
+			<id-00002>
+				<public />
+				<animspeed type="number">100</animspeed>
+				<animtype type="string">flicker</animtype>
+				<bright type="number">5</bright>
+				<color type="string">FFFFFCC3</color>
+				<dim type="number">10</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">600</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Candle</name>
+				<tag type="string">candle</tag>
+			</id-00002>
+			<id-00003>
+				<public />
+				<animspeed type="number">25</animspeed>
+				<animtype type="string">flicker</animtype>
+				<bright type="number">20</bright>
+				<color type="string">FFFFF3E1</color>
+				<dim type="number">40</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">600</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Torch</name>
+				<tag type="string">torch</tag>
+			</id-00003>
+			<id-00004>
+				<public />
+				<animspeed type="number">100</animspeed>
+				<bright type="number">30</bright>
+				<color type="string">FFF9FEFF</color>
+				<dim type="number">60</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">3600</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Lantern</name>
+				<tag type="string">lantern</tag>
+			</id-00004>
+			<id-00005>
+				<public />
+				<animspeed type="number">100</animspeed>
+				<bright type="number">15</bright>
+				<color type="string">FF000000</color>
+				<dim type="number">15</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">100</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Spell - Darkness</name>
+				<tag type="string">darkness</tag>
+			</id-00005>
+			<id-00006>
+				<public />
+				<animspeed type="number">100</animspeed>
+				<bright type="number">20</bright>
+				<color type="string">FFFFF3E1</color>
+				<dim type="number">40</dim>
+				<dimfalloff type="number">50</dimfalloff>
+				<duration type="number">600</duration>
+				<falloff type="number">25</falloff>
+				<name type="string">Spell - Light</name>
+				<tag type="string">light</tag>
+			</id-00006>
+		</tokenlight>
+	</settings>
+	<ume>
+		<public />
+		<calendars>
+			<public />
+			<Gregorian_Calendar_gregorian>
+				<public />
+				<moons>
+					<public />
+					<id-00001>
+						<public />
+						<cycledays type="number">30</cycledays>
+						<name type="string">New Moon</name>
+						<offset type="number">0</offset>
+						<primary type="number">1</primary>
+					</id-00001>
+					<id-00002>
+						<public />
+						<cycledays type="number">30</cycledays>
+						<name type="string">New Moon</name>
+						<offset type="number">0</offset>
+						<primary type="number">0</primary>
+					</id-00002>
+					<id-00003>
+						<public />
+						<cycledays type="number">30</cycledays>
+						<name type="string">New Moon</name>
+						<offset type="number">0</offset>
+						<primary type="number">0</primary>
+					</id-00003>
+					<id-00004>
+						<public />
+						<cycledays type="number">30</cycledays>
+						<name type="string">New Moon</name>
+						<offset type="number">0</offset>
+						<primary type="number">0</primary>
+					</id-00004>
+				</moons>
+				<name type="string">Gregorian Calendar</name>
+			</Gregorian_Calendar_gregorian>
+		</calendars>
+	</ume>
+</root>
